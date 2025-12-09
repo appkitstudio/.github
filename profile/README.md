@@ -1,1 +1,3 @@
-# Welcome to AppKitStudio\n\nWe build awesome Mac apps!
+# Welcome to AppKitStudio
+
+We build awesome Mac apps!
